@@ -1,0 +1,30 @@
+{
+  "description": "Exact rational witness for C_84b <= 1898963/1000000 = 1.898963 via 8-atom Gaussian mixture + 16-term Chebyshev radial charge on SDP2026c field tower",
+  "c_num": 101037,
+  "c_den": 1000000,
+  "s_num": 26,
+  "s_den": 23,
+  "a_num": 3,
+  "a_den": 10,
+  "B_num": 273050,
+  "B_den": 1000000,
+  "R_cut": 14,
+  "rates_num": [317, 688, 1387, 2934, 9174, 27095, 75292, 237137],
+  "rates_den": 10000,
+  "fees_num": [882, 5531, 39194, 220949, 266824, 155999, 99240, 70445],
+  "fees_den": 1000000,
+  "phi_cheb_num": [97045, 35093, -113326, 43656, -33513, 857, 654, -10244, 5675, -6933, 2480, -2413, 35, -357, -440, -43],
+  "phi_cheb_den": 1000000,
+  "external_sdp2026c": {
+    "log_rd_num": 413867079,
+    "log_rd_den": 100000000,
+    "mark_in_num": 9268169,
+    "mark_in_den": 10000000,
+    "mark_out_num": 1716404,
+    "mark_out_den": 1000000,
+    "real_places_loss_num": 5,
+    "real_places_loss_den": 10000000,
+    "reserve_margin_num": 1,
+    "reserve_margin_den": 1000000
+  }
+}
